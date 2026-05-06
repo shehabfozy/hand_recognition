@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+received_screenshots/
+.snapshots/
+*.jpg
+*.png
+.vscode/
+.idea/
